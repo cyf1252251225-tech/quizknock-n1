@@ -33,6 +33,9 @@ input::placeholder{color:#777}button[aria-pressed="true"]{background:#f1e4e4;bor
 .playerbox>button{border:2px solid var(--ink);box-shadow:2px 2px 0 var(--ink)}
 .playercontrols button.primary{background:var(--accent);border-color:var(--ink)}
 .playerframe{border-radius:2px}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline-color:var(--yellow)}
+
+/* Desktop-only font weight correction; touch devices retain original typography. */
+@media (hover:hover) and (pointer:fine){.sample p{font-weight:700}.sample mark{font-weight:800}.grammar{font-weight:700}}
 </style></head>
 <body>
 <header><div class="wrap mast"><div><h1>QuizKnock <span>× N1 文法</span></h1></div><a class="listlink" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/playlist?list=PLynCeSdpMqxCBtZzRikWkdbRGS9csjDYT">出口仁 · N1 完整课程</a></div></header>
