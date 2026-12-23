@@ -66,6 +66,6 @@ for(const r of items){let examples=visibleExamples(r);let has=examples.some(e=>e
 for(const e of examples){const sample=elem("div","sample"),p=elem("p");let i=e.text.indexOf(e.match);if(i>=0){p.append(document.createTextNode(e.text.slice(0,i)),elem("mark","",e.match),document.createTextNode(e.text.slice(i+e.match.length)))}else p.textContent=e.text;sample.append(p,elem("small","",e.title));if(e.video){
 sample.append(createPlayerBox(e.video,Math.max(0,Number(e.seconds)||0),"例句视频","https://www.youtube.com/watch?v="+e.video+"&t="+e.seconds+"s",true));
 }content.append(sample)}
-d.append(content);$("results").append(d);if(query&&items.length<=4)d.open=true;}}
+d.append(content);$("results").append(d);}}
 $("query").addEventListener("input",render);$("found").addEventListener("click",()=>{only=!only;$("found").setAttribute("aria-pressed",String(only));render()});render();
 </script></body></html>
