@@ -9513,7 +9513,18 @@ const grammarData = [
     "p": 5,
     "grammar": "～でした・～じゃありませんでした（名詞過去）",
     "lesson": "9FgAj3ONjUw",
-    "examples": [],
+    "examples": [
+      {
+        "text": "かなり早い正解でしたね。",
+        "match": "正解でした",
+        "video": "VuhpSBjK7Oc",
+        "at": "2:22:00",
+        "seconds": 8520,
+        "title": "QuizKnock · 暇つぶしにおすすめQuizKnock動画12選",
+        "note": "剪辑 · 自动字幕（内嵌未核实）",
+        "live": false
+      }
+    ],
     "level": "N5"
   },
   {
@@ -9922,7 +9933,18 @@ const grammarData = [
     "p": 17,
     "grammar": "もらいます",
     "lesson": "3qSNQQKTWmQ",
-    "examples": [],
+    "examples": [
+      {
+        "text": "1個もらう人",
+        "match": "もらう",
+        "video": "VuhpSBjK7Oc",
+        "at": "27:49",
+        "seconds": 1669,
+        "title": "QuizKnock · 暇つぶしにおすすめQuizKnock動画12選",
+        "note": "剪辑 · 自动字幕（内嵌未核实）",
+        "live": false
+      }
+    ],
     "level": "N5"
   },
   {
@@ -10423,7 +10445,18 @@ const grammarData = [
     "p": 33,
     "grammar": "～まえに",
     "lesson": "_b61ETBoZvo",
-    "examples": [],
+    "examples": [
+      {
+        "text": "気づかれる前に全部潰したの",
+        "match": "前に",
+        "video": "VuhpSBjK7Oc",
+        "at": "1:28:41",
+        "seconds": 5321,
+        "title": "QuizKnock · 暇つぶしにおすすめQuizKnock動画12選",
+        "note": "剪辑 · 自动字幕（内嵌未核实）",
+        "live": false
+      }
+    ],
     "level": "N5"
   },
   {
@@ -10827,7 +10860,18 @@ const grammarData = [
     "p": 44,
     "grammar": "助詞：逆接「が」",
     "lesson": "O1lrGDGSdpU",
-    "examples": [],
+    "examples": [
+      {
+        "text": "部分ではあったんですが、なんとかひり出せた",
+        "match": "が、なんとか",
+        "video": "VuhpSBjK7Oc",
+        "at": "2:29:25",
+        "seconds": 8965,
+        "title": "QuizKnock · 暇つぶしにおすすめQuizKnock動画12選",
+        "note": "剪辑 · 自动字幕（内嵌未核实）",
+        "live": false
+      }
+    ],
     "level": "N5"
   },
   {
@@ -10965,7 +11009,18 @@ const grammarData = [
     "p": 49,
     "grammar": "助詞：目的「に」",
     "lesson": "UWNPlkI1KTU",
-    "examples": [],
+    "examples": [
+      {
+        "text": "買い出しに行ったりするので",
+        "match": "買い出しに",
+        "video": "VuhpSBjK7Oc",
+        "at": "2:45",
+        "seconds": 165,
+        "title": "QuizKnock · 暇つぶしにおすすめQuizKnock動画12選",
+        "note": "剪辑 · 自动字幕（内嵌未核实）",
+        "live": false
+      }
+    ],
     "level": "N5"
   },
   {
@@ -10981,7 +11036,18 @@ const grammarData = [
     "p": 50,
     "grammar": "助詞：言及範囲「で」",
     "lesson": "oM414c0ltUQ",
-    "examples": [],
+    "examples": [
+      {
+        "text": "今までで一番納得がい",
+        "match": "今までで",
+        "video": "VuhpSBjK7Oc",
+        "at": "15:30",
+        "seconds": 930,
+        "title": "QuizKnock · 暇つぶしにおすすめQuizKnock動画12選",
+        "note": "剪辑 · 自动字幕（内嵌未核实）",
+        "live": false
+      }
+    ],
     "level": "N5"
   },
   {
@@ -11100,7 +11166,18 @@ const grammarData = [
     "p": 54,
     "grammar": "～中",
     "lesson": "FDrYbQBOEVw",
-    "examples": [],
+    "examples": [
+      {
+        "text": "世界中を旅行しながら",
+        "match": "世界中",
+        "video": "VuhpSBjK7Oc",
+        "at": "1:48:57",
+        "seconds": 6537,
+        "title": "QuizKnock · 暇つぶしにおすすめQuizKnock動画12選",
+        "note": "剪辑 · 自动字幕（内嵌未核实）",
+        "live": false
+      }
+    ],
     "level": "N5"
   },
   {
@@ -11165,7 +11242,18 @@ const grammarData = [
     "p": 56,
     "grammar": "～という（名称導入）",
     "lesson": "4ddcTf2CFf8",
-    "examples": [],
+    "examples": [
+      {
+        "text": "ロッキーという名前で販売されていた",
+        "match": "という名前",
+        "video": "VuhpSBjK7Oc",
+        "at": "1:08:27",
+        "seconds": 4107,
+        "title": "QuizKnock · 暇つぶしにおすすめQuizKnock動画12選",
+        "note": "剪辑 · 自动字幕（内嵌未核实）",
+        "live": false
+      }
+    ],
     "level": "N5"
   },
   {
