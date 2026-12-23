@@ -179,18 +179,7 @@ const grammarData = [
     "p": 6,
     "grammar": "～がてら",
     "lesson": "ED5RvhDzlFU",
-    "examples": [
-      {
-        "text": "確認がてらご覧ください。",
-        "match": "確認がてら",
-        "video": "jPX5c3STfGE",
-        "at": "6:08",
-        "seconds": 368,
-        "title": "QuizKnock · 【実質無限】正解したら制限時間が伸びるクイズ",
-        "note": "剪辑 · Filmot 自动字幕（内嵌未核实）",
-        "live": false
-      }
-    ],
+    "examples": [],
     "level": "N1"
   },
   {
@@ -8450,16 +8439,6 @@ const grammarData = [
     "lesson": "dmJXOayhHsM",
     "examples": [
       {
-        "text": "確認がてらご覧ください。",
-        "match": "ご覧ください",
-        "video": "jPX5c3STfGE",
-        "at": "6:08",
-        "seconds": 368,
-        "title": "QuizKnock · 【実質無限】正解したら制限時間が伸びるクイズ",
-        "note": "剪辑 · Filmot 自动字幕（内嵌未核实）",
-        "live": false
-      },
-      {
         "text": "こちらをご覧くださいと言っておきながら見てはいけない",
         "match": "ご覧ください",
         "video": "9e1lcW3Gdw4",
@@ -8526,16 +8505,6 @@ const grammarData = [
     "grammar": "お～・ご～",
     "lesson": "QCJVGCKTTLo",
     "examples": [
-      {
-        "text": "確認がてらご覧ください。",
-        "match": "ご覧",
-        "video": "jPX5c3STfGE",
-        "at": "6:08",
-        "seconds": 368,
-        "title": "QuizKnock · 【実質無限】正解したら制限時間が伸びるクイズ",
-        "note": "剪辑 · Filmot 自动字幕（内嵌未核实）",
-        "live": false
-      },
       {
         "text": "皆さんにお知らせがあるんですけど",
         "match": "お知らせ",
