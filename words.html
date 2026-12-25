@@ -99,13 +99,26 @@ function render(rows){
   list.replaceChildren(fragment);
   allButton.setAttribute('aria-pressed',String(rows===pool));
 }
+const groups=labels.map(()=>[]);
+words.forEach((row,i)=>groups[categories[i]].push(row));
+const frequency=row=>row[3]==='—'?-1:parseInt(row[3],10);
 document.querySelector('#draw').onclick=()=>{
   const sample=new Map();
-  while(sample.size<20){
-    const row=pool[Math.floor(Math.random()*pool.length)];
-    sample.set(row[0],row);
+  function take(group,count){
+    const remaining=group.slice();
+    while(count>0 && remaining.length){
+      const i=Math.floor(Math.random()*remaining.length);
+      const row=remaining[i];
+      remaining[i]=remaining[remaining.length-1];
+      remaining.pop();
+      if(sample.has(row[0]))continue;
+      sample.set(row[0],row);
+      count--;
+    }
   }
-  render(sample.values());
+  if(pool===words)groups.forEach(group=>take(group,2));
+  else take(pool,20);
+  render([...sample.values()].sort((a,b)=>frequency(b)-frequency(a)));
 };
 allButton.onclick=()=>render(pool);
 render(pool);
