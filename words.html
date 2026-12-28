@@ -75,7 +75,7 @@ select.onchange=()=>{
 };
 function render(rows){
   const fragment=document.createDocumentFragment();
-  for(const row of [['单词','平假名','中文释义','出现回数','音调'],...rows]){
+  for(const row of [['单词','平假名','中文释义','出现回数','音调'],...rows.slice().sort((a,b)=>frequency(b)-frequency(a))]){
     const line=document.createElement('div');
     line.className='word';
     row.forEach((value,i)=>{
@@ -118,7 +118,7 @@ document.querySelector('#draw').onclick=()=>{
   }
   if(pool===words)groups.forEach(group=>take(group,2));
   else take(pool,20);
-  render([...sample.values()].sort((a,b)=>frequency(b)-frequency(a)));
+  render([...sample.values()]);
 };
 allButton.onclick=()=>render(pool);
 render(pool);
